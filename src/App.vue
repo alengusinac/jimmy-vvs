@@ -1,26 +1,28 @@
 <script setup>
 import Header from "./components/Header.vue";
 import Hero from "./components/Hero.vue";
+import OmOss from "./components/OmOss.vue";
+import Services from "./components/Services.vue";
+import ProcessSteps from "./components/ProcessSteps.vue";
+import Testimonials from "./components/Testimonials.vue";
+import FaqSection from "./components/FaqSection.vue";
+import CtaSection from "./components/CtaSection.vue";
+import ContactSection from "./components/ContactSection.vue";
+import SiteFooter from "./components/SiteFooter.vue";
 </script>
 
 <template>
   <div>
     <Header />
     <Hero />
+    <OmOss />
+    <Services />
+    <ProcessSteps />
+    <Testimonials />
+    <CtaSection />
+    <FaqSection />
+    <ContactSection />
+    <SiteFooter />
   </div>
 </template>
 
-<style scoped>
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.vue:hover {
-  filter: drop-shadow(0 0 2em #42b883aa);
-}
-</style>
